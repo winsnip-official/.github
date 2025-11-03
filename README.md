@@ -11,9 +11,9 @@
  ╚══╝╚══╝ ╚═╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═══╝╚═╝╚═╝     
 ```
 
-[![Profile Views](https://komarev.com/ghpvc/?username=winsnip_official&color=brightgreen&style=flat-square)](https://github.com/winsnip_official)
-[![GitHub followers](https://img.shields.io/github/followers/winsnip_official?style=social)](https://github.com/winsnip_official)
-[![GitHub User's stars](https://img.shields.io/github/stars/winsnip_official?style=social)](https://github.com/winsnip_official)
+[![Profile Views](https://komarev.com/ghpvc/?username=winsnip-official&color=brightgreen&style=flat-square)](https://github.com/winsnip-official)
+[![GitHub followers](https://img.shields.io/github/followers/winsnip-official?style=social)](https://github.com/winsnip-official)
+[![GitHub User's stars](https://img.shields.io/github/stars/winsnip-official?style=social)](https://github.com/winsnip-official)
 
 **🚀 Professional Blockchain Validator & Infrastructure Expert from Malaysia 🇲🇾**
 
@@ -40,14 +40,14 @@ I'm a **professional blockchain validator** and **infrastructure specialist** ba
 <div align="center">
 
 ### 📈 **GitHub Statistics**
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=winsnip_official&show_icons=true&hide_border=true&count_private=true&theme=github_dark&bg_color=0d1117" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=winsnip_official&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=winsnip-official&show_icons=true&hide_border=true&count_private=true&theme=github_dark&bg_color=0d1117" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=winsnip-official&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117" />
 
 ### 🔥 **Contribution Streak**
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=winsnip_official&theme=dark&hide_border=true&background=0d1117" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=winsnip-official&theme=dark&hide_border=true&background=0d1117" />
 
 ### 🏆 **GitHub Achievements**
-<img src="https://github-profile-trophy.vercel.app/?username=winsnip_official&theme=darkhub&no-frame=true&row=1&column=7" />
+<img src="https://github-profile-trophy.vercel.app/?username=winsnip-official&theme=darkhub&no-frame=true&row=1&column=7" />
 
 </div>
 
